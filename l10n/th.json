@@ -1,5 +1,26 @@
 { "translations": {
     "Welcome" : "ยินดีต้อนรับ",
-    "Choose" : "เลือก"
+    "Dashboard widget to display welcome content" : "วิดเจ็ตแดชบอร์ดสำหรับแสดงเนื้อหาต้อนรับ",
+    "ℹ A Markdown rendering Dashboard widget to welcome all users.\n\n⚙ Configure via `Settings > Administration > Theming > Welcome widget`\n\n📄 Pick a Markdown document to be rendered in the widget\n\n💡 If no document is chosen, the widget won't be shown\n\n📝 Edit the Markdown document to update the widget in real-time\n\n🖼 Images are also supported\n\n💬 Configure a contact person to directly start a chat with (requires [Nextcloud Talk](https://apps.nextcloud.com/apps/spreed) to be installed)" : "ℹ วิดเจ็ตแดชบอร์ดที่เรนเดอร์ Markdown เพื่อต้อนรับผู้ใช้ทุกคน\n\n⚙ กำหนดค่าได้ที่ `Settings > Administration > Theming > Welcome widget`\n\n📄 เลือกเอกสาร Markdown ที่จะเรนเดอร์ในวิดเจ็ต\n\n💡 หากไม่ได้เลือกเอกสาร วิดเจ็ตจะไม่แสดง\n\n📝 แก้ไขเอกสาร Markdown เพื่ออัปเดตวิดเจ็ตแบบเรียลไทม์\n\n🖼 รองรับรูปภาพด้วย\n\n💬 กำหนดค่าผู้ติดต่อเพื่อให้เริ่มแชตกับผู้นั้นได้โดยตรง (ต้องติดตั้ง [Nextcloud Talk](https://apps.nextcloud.com/apps/spreed))",
+    "Welcome admin options saved" : "บันทึกตัวเลือกผู้ดูแลระบบของวิดเจ็ตต้อนรับแล้ว",
+    "Failed to save welcome admin options" : "บันทึกตัวเลือกผู้ดูแลระบบของวิดเจ็ตต้อนรับไม่สำเร็จ",
+    "Choose markdown welcome content file" : "เลือกไฟล์เนื้อหาต้อนรับแบบ markdown",
+    "Choose" : "เลือก",
+    "The Welcome widget is now enabled for all active users" : "เปิดใช้วิดเจ็ตต้อนรับสำหรับผู้ใช้ที่ใช้งานอยู่ทั้งหมดแล้ว",
+    "Failed to enable the Welcome widget" : "เปิดใช้วิดเจ็ตต้อนรับไม่สำเร็จ",
+    "Welcome widget" : "วิดเจ็ตต้อนรับ",
+    "The dashboard welcome widget will be displayed for all users only if you choose a markdown file." : "วิดเจ็ตต้อนรับบนแดชบอร์ดจะแสดงให้ผู้ใช้ทุกคนเมื่อคุณเลือกไฟล์ markdown แล้วเท่านั้น",
+    "Markdown content file" : "ไฟล์เนื้อหา Markdown",
+    "No file" : "ไม่มีไฟล์",
+    "Widget title" : "ชื่อวิดเจ็ต",
+    "Support contact" : "ผู้ติดต่อฝ่ายสนับสนุน",
+    "Choose a support user" : "เลือกผู้ใช้ฝ่ายสนับสนุน",
+    "Support text" : "ข้อความฝ่ายสนับสนุน",
+    "Example: Call {name} to get help." : "ตัวอย่าง: โทรหา {name} เพื่อขอความช่วยเหลือ",
+    "{name} will be replaced by the support user name" : "{name} จะถูกแทนที่ด้วยชื่อผู้ใช้ฝ่ายสนับสนุน",
+    "Enable the widget for all users" : "เปิดใช้วิดเจ็ตสำหรับผู้ใช้ทั้งหมด",
+    "No welcome content" : "ไม่มีเนื้อหาต้อนรับ",
+    "Talk to your support contact ({name})" : "พูดคุยกับผู้ติดต่อฝ่ายสนับสนุนของคุณ ({name})",
+    "Talk to {name}" : "พูดคุยกับ {name}"
 },"pluralForm" :"nplurals=1; plural=0;"
 }
